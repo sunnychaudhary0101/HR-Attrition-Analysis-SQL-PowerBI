@@ -71,9 +71,11 @@ File	Description
 HR_Employee_Data_Unclean.csv	Raw, messy dataset
 HR_Analytics_Full_Script.sql	All SQL: cleaning, view, analysis queries
 HR_Attrition_Dashboard.pbix	Power BI dashboard
-HR_Dashboard_Theme.json	Power BI theme
 How to reproduce
 Create a database HR_Analytics in SQL Server
+
+AUTHOR: Sunny Chaudhary/ Linkdin(https://www.linkedin.com/in/sunny-chaudhary-3668a7353/)
+
 Import the CSV as table dbo.HR_Employee (all columns as nvarchar(50))
 Run HR_Analytics_Full_Script.sql section by section
 Open the .pbix file and point the data source to your SQL Server
